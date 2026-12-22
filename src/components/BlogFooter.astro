@@ -18,8 +18,11 @@ import {formatDate} from "../utils/formatDate.js";
       <div>{t('footer.releaseTime')}：{formatDate(date)}</div> : ''
   }
   {
-    site.url?   <div>
-      {t('footer.originalLink')}：<a href={new URL(url, site.url).href} class="hover:text-skin-active">{new URL(url, site.url).href}</a>
-    </div>: ''
+    site.url ? (() => {
+      const originalUrl = new URL(url, site.url).href
+      return <div>
+        {t('footer.originalLink')}：<a href={originalUrl} class="hover:text-skin-active">{decodeURI(originalUrl)}</a>
+      </div>
+    })() : ''
   }
 </div>

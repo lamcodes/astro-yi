@@ -1,7 +1,7 @@
 ---
 id: 'unique-20250802-232710'
-title: 'docker容器内ssl证书异常 x509'
-description: ''
+title: 'Docker 容器内 SSL 证书异常：x509: certificate signed by unknown authority 排查与解决'
+description: '排查 Docker 容器访问外部 HTTPS 接口报错 x509: certificate signed by unknown authority 的原因，包含证书链检查与证书目录挂载方案。'
 date: 2025-08-02 14:26:22
 date_updated: 2025-08-02 18:26:22
 tags: ['docker', 'ssl', 'x509']

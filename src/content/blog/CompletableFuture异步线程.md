@@ -1,7 +1,7 @@
 ---
 id: 'unique-20241114-221355'
 title: 'CompletableFuture异步线程'
-description: ''
+description: '记录 Java CompletableFuture 异步编程的学习笔记，对比 Future 与回调组合操作并附参考资料。'
 date: 2024-11-14 18:10:05
 date_updated: 2024-11-14 18:10:05
 tags: ['java']

@@ -1,7 +1,7 @@
 ---
 id: 'unique-20250922-000149'
-title: 'oepnjdk版本一览'
-description: ''
+title: 'OpenJDK 版本一览'
+description: '速查 OpenJDK 版本发布规则、LTS 长期支持周期，以及主流 JDK 发行版介绍与下载地址。'
 date: 2025-09-22 00:01:49
 date_updated: 2025-09-22 00:01:49
 tags: ['openjdk', 'java', 'jdk']

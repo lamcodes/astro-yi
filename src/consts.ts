@@ -18,7 +18,7 @@
 export const site = {
   title: "Zane Blog", // required - 网站标题，用于 BaseHead.astro, Header.astro, RSS.xml.js
   // favicon: "/favicon.svg", // 已弃用，使用 favicon16 和 favicon32 替代
-  description: "Welcome to my independent blog website! ", // 网站描述，用于 BaseHead.astro, RSS.xml.js
+  description: "Zane 的技术博客，记录后端开发、AI 工具、效率工具与软路由等技术实践与问题排查。", // 网站描述，用于 BaseHead.astro, RSS.xml.js
   author: "Zane", // required - 作者名称，用于 BlogFooter.astro
   avatar: "/avatar.png", // required - 个人头像，用于 BaseHead.astro, Header.astro, Profile.astro
   url: "https://blog.zkplife.com", // required - 网站链接，用于 BlogFooter.astro, RSS.xml.js

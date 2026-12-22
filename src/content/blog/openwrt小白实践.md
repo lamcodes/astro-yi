@@ -1,7 +1,7 @@
 ---
 id: "unique-20250616-140704"
 title: "openwrt小白实践"
-description: ""
+description: '记录斐讯 N1 盒子刷入 OpenWrt 作为旁路由的入门实践，包括主旁路由网关/DHCP 配置与 OpenClash 初始设置。'
 date: 2025-06-16 18:10:05
 date_updated: 2025-06-16 18:10:05
 tags: ["openwrt", "软路由", "n1"]

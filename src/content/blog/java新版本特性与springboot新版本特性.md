@@ -1,7 +1,7 @@
 ---
 id: "unique-20250616-140726"
 title: "java新版本特性与springboot新版本特性"
-description: ""
+description: '整理 Java 17 至 Java 25 (LTS) 与 Spring Boot 新版本核心特性及 JEP 参考资料。'
 date: 2025-06-16 18:10:05
 date_created: 2025-06-16
 date_updated: 2025-06-16 18:10:05
@@ -1073,5 +1073,3 @@ java -XX:+UseZGC -XX:+ZGenerational ...
 Java 22 到 24 版本继续推动平台创新，引入了多项处于预览和孵化器阶段的功能，这些功能旨在进一步提升性能、简化开发并增强安全性。
 
 **java25（LTS）：预计 2025 年 9 月发布**
-
-## 

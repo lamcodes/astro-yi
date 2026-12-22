@@ -1,7 +1,7 @@
 ---
 id: 'unique-20251015-133920'
 title: 'tcp的序列号与确认号的变化'
-description: ''
+description: '总结 TCP 序列号 seq 与确认号 ack 的计算公式，区分普通数据包与 SYN/FIN 报文的累加规则。'
 date: 2025-10-15 13:39:20
 date_updated: 2025-10-15 13:39:20
 tags: ['tcp', '网络协议']

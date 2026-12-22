@@ -1,7 +1,7 @@
 ---
 id: "unique-20260106-160358"
 title: "Spring Boot Maven 依赖与插件管理：从 Parent 到 BOM 的完整机制"
-description: ""
+description: '从 Maven packaging、Parent 继承到 BOM 导入，完整拆解 Spring Boot 的依赖管理与插件管理机制。'
 date: 2026-01-06 16:03:58
 date_updated: 2026-01-06 16:03:58
 tags: ["springboot", "maven", "java"]

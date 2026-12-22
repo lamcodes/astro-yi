@@ -1,7 +1,7 @@
 ---
 id: "unique-20250918-094414"
 title: "j1900软路由安装配置openwrt"
-description: ""
+description: '记录 J1900 软路由替代斐讯 N1 的 OpenWrt 安装配置过程，含网络拓扑、启动方式与固件镜像选择。'
 date: 2025-09-18 09:44:14
 date_updated: 2025-09-18 09:44:14
 tags: ["软路由", "openwrt", "j1900"]

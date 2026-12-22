@@ -6,6 +6,7 @@ import BlogFooter from '../../components/BlogFooter.astro'
 import { getBlogPath, shouldIncludeEntry } from '../../utils/content-entry';
 import {getCollectionByName} from "../../utils/getCollectionByName";
 import {sortPostsByDate} from "../../utils/sortPostsByDate";
+import {getRelatedPosts} from "../../utils/getRelatedPosts";
 import Donate from '../../components/Donate.astro'
 import {donate, site} from "../../consts";
 
@@ -62,6 +63,7 @@ if (sortPosts[currentPostIndex - 1]) {
 if (sortPosts[currentPostIndex + 1]) {
   nextPost = sortPosts[currentPostIndex + 1];
 }
+const relatedPosts = getRelatedPosts(entry, posts, 3);
 ---
 <BlogPost
   frontmatter={entry.data}
@@ -106,6 +108,27 @@ if (sortPosts[currentPostIndex + 1]) {
       }
     </div>
     <BlogFooter title={entry.data.title} url={getBlogPath(entry.id)} date={entry.data.date}></BlogFooter>
+    {
+      relatedPosts.length > 0 && (
+        <section class="my-6">
+          <div class="text-sm font-semibold text-skin-base mb-2 flex items-center gap-1.5">
+            <i class="ri-links-line" />
+            <span>相关文章</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            {relatedPosts.map((related) => (
+              <a
+                href={getBlogPath(related.id)}
+                class="block rounded-lg bg-skin-card px-3.5 py-2.5 text-sm text-skin-base hover:text-skin-active transition-colors truncate"
+                title={related.data.title}
+              >
+                {related.data.title}
+              </a>
+            ))}
+          </div>
+        </section>
+      )
+    }
     {
       donate.enable && entry.data.donate &&
       <Donate></Donate>
